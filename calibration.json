@@ -39,7 +39,7 @@
     }
   },
   "global_stats": {
-    "total_scanned": 2514,
+    "total_scanned": 2524,
     "total_flagged": 6,
     "total_resolved": 3,
     "overall_winrate": 0.6667,
@@ -52,5 +52,5 @@
       "winrate": 0.6667
     }
   },
-  "last_updated": "2026-12-06T23:50:14.585544Z"
+  "last_updated": "2026-12-07T05:45:46.631647Z"
 }
